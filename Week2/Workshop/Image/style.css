@@ -1,0 +1,25 @@
+body {
+	background-color: darkred;
+}
+h1 {
+	color: white;
+	p.a
+	font: 20px Roboto, sans-serif;
+	font-style:italic;
+	text-align: center;
+}
+
+h3 {
+	color:white;
+	p.a 
+	font: 10px New Roman, sans-serif;
+	text-align: center;
+}
+
+img{
+	display: block;
+	margin-right: auto;
+	margin-left: auto;
+	width: 25%;
+}
+
